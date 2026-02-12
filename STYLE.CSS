@@ -1,0 +1,82 @@
+img {
+  width: 500px;
+  height:500px;
+}
+body {
+  background-color: skyblue;
+  font-family: Arial;
+}
+
+header {
+  background: orange;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  color: green;
+}
+
+.hero {
+  background: url('hero.jpg') no-repeat center;
+  height: 50px;
+  display: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h2 {
+  color: white;
+  animation: fadeZoom 2s;
+}
+
+@keyframes fadeZoom {
+  from {opacity: 0; transform: scale(0.9);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+.destinations {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px gray;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.packages {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.package {
+  border: 2px solid gray;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.package:hover {
+  border-color: orange;
+}
+
+footer {
+  background: orange;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
